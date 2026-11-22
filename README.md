@@ -67,3 +67,6 @@ docker compose down -v     # зупинити і видалити
 ## Джерела
 
 https://www.tvmaze.com (CC BY-SA)
+
+
+BOT TEST
